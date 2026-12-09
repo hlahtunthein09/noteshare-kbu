@@ -1,0 +1,10 @@
+# Preserve original document and image bytes across Windows/Git checkouts.
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary

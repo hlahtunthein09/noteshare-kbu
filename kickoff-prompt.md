@@ -1,0 +1,13 @@
+# NoteShare KBU — Kickoff (send to implementation agent)
+
+Read AGENTS.md, CLAUDE.md, docs/project-spec.md, docs/implementation-plan.md and docs/index.md in full. This is an 8-hour hackathon training project using Three-Pass Delivery; avoid the exhaustive per-feature review workflow used on Campusloop. The eight product decisions are final, including the amendment: PDF preview only; Word and Excel original downloads only. No conversion or separate preview files. No SMTP setup.
+
+I authorize S00 technical spikes and shared foundation preparation locally. Inspect the actual repo and existing scaffold; reuse working configurations. If compatible Campusloop authentication code is accessible, inspect and reuse only the relevant pieces, never its secrets or backend project. Do not re-create a working scaffold unnecessarily.
+
+Run risk-first preflight immediately: CLI project access, intended NoteShare target, schema/history, private storage permissions, actual PDF preview and original Office download, deployment readiness. Use the 45-minute spike budget and 30-minute shared foundation budget from the plan. Record actual elapsed time; ask me for the missing start time only if needed for precise tracking, do not stop local work for it.
+
+Remote actions are not authorized merely by an environment URL. If a dedicated NoteShare Supabase project and exact allowed migration/configuration/fixture/deployment actions have not been explicitly confirmed by me, perform safe local work and read-only authorized checks, then report the specific manual action/authorization required. Do not use Campusloop's Supabase project, make protected files public, create real student data, send emails, or expose credentials. Once remote scope is confirmed, execute the authorized spike checks using fictional accounts and permitted documents. Keep migration history consistent and inspect existing data before changes.
+
+Prepare the minimal shared schema, RLS/role/eligibility contracts, SSR setup and representative fixture content. No UI polish or future features. Use the original PDF bytes; test browser viewer on desktop/mobile manually (PDF.js only if required). Ensure Word/Excel are download-only. No browser automation. Do not claim remote or manual tests passed unless actually performed.
+
+Update docs/index.md with results, exact revision, blockers, elapsed time, shared interfaces and proposed parallel lane ownership. Stop at the spike/foundation checkpoint and report READY_FOR_REVIEW if required checks passed; otherwise PARTIAL/BLOCKED and state precisely which work remains. Do not start Pass 1 without my authorization. Once Pass 1 is approved, implement all thin core slices within that pass without waiting for approval after each feature.

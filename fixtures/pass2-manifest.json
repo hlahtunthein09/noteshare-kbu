@@ -1,0 +1,233 @@
+[
+  {
+    "filename": "variables-and-assignment.pdf",
+    "title": "Variables and assignment (fictional demo)",
+    "description": "A variable gives a name to a value. Assignment updates the value associated with that name.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2102,
+    "sha256": "547b0dc78c176a0c9447e7e8bc36639d6d39a72ab0ded60f7a9fbf4778ba4b26",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "numbers-and-arithmetic.pdf",
+    "title": "Numbers and arithmetic (fictional demo)",
+    "description": "Arithmetic expressions combine numeric values. Parentheses make the order of calculation explicit.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2093,
+    "sha256": "d6eaecd249edfed2124863f008a3cbd86797eee75ef3eb27d63cb469b0395c7d",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "strings-and-text.pdf",
+    "title": "Strings and text (fictional demo)",
+    "description": "A string represents text. Joining two strings creates a new text value.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2038,
+    "sha256": "411240004ff410d689de89c438b0940478601b853463513048c0a916ea37b416",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "booleans-and-comparisons.pdf",
+    "title": "Booleans and comparisons (fictional demo)",
+    "description": "A comparison produces a Boolean value: true or false. A condition uses that value to choose behavior.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2071,
+    "sha256": "0dad5cb24e9ca94657364b42010a662bdbfbd2ef6556755211e1ed91a3d68a93",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "conditional-branches.pdf",
+    "title": "Conditional branches (fictional demo)",
+    "description": "An if/else statement selects a branch according to a condition. Only the selected branch runs.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2089,
+    "sha256": "0c2bb1fbdda29e0b6becfb2e098b882d95ceec3cc8e6822770795ceb38839d08",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "loops-and-repetition.pdf",
+    "title": "Loops and repetition (fictional demo)",
+    "description": "A loop repeats a block. Check the starting value, stopping condition and update to avoid unintended repetition.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2104,
+    "sha256": "83bffd98a96eab2ccc5a15dd041a455726cbb8f557892b6fd7155a6352cd502a",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "lists-and-positions.pdf",
+    "title": "Lists and positions (fictional demo)",
+    "description": "A list holds an ordered sequence. In a zero-based index system, the first position has index 0.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2091,
+    "sha256": "0aa7dd8bc35722257fdba55fa5a2a0217b37e509f75daaf2618fe9aefa374035",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "functions-and-return-values.pdf",
+    "title": "Functions and return values (fictional demo)",
+    "description": "A function groups a calculation so it can be reused. A return value passes the result back to the caller.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2071,
+    "sha256": "6b2063dd75b097bf097077178a5ce2f06b02730a4139be629878d66ddd45bea0",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "input-and-validation.pdf",
+    "title": "Input and validation (fictional demo)",
+    "description": "Treat input as untrusted data. Check format and bounds before using it in a calculation.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2089,
+    "sha256": "1ec8e9c279e8a595dbbbc87d30967f8170d6ae5be749fc37eec4e88322e75705",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "small-test-cases.pdf",
+    "title": "Small test cases (fictional demo)",
+    "description": "A test compares an actual result with an expected result. Boundary cases check the edges of a rule.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2098,
+    "sha256": "25c8d98d6df9bd3ab0c9073d03f30125e087e12fd6609eb238e2b95c9d75cc5c",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "reading-error-messages.pdf",
+    "title": "Reading error messages (fictional demo)",
+    "description": "An error message points to a failed operation. Reproduce the smallest failing input before changing the program.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2113,
+    "sha256": "cdbd536d1ddcee631d97b5ae9f89d3b2db5c9914c18f8e76806bcec33982efda",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "tables-and-records.pdf",
+    "title": "Tables and records (fictional demo)",
+    "description": "A table organizes records into rows with named columns. Each row describes one item in the chosen model.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2097,
+    "sha256": "cbad23d46b03ba803c9f683e576140b54bfccf6e562032ced36df35d1f3ab175",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "primary-keys.pdf",
+    "title": "Primary keys (fictional demo)",
+    "description": "A primary key uniquely identifies a row. It is unique and non-null so another operation can refer to that row.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2075,
+    "sha256": "28e59ada56c1c65a42289be8417c1acfaf3565c2d7b160f9db366a974c7db47b",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "choosing-data-types.pdf",
+    "title": "Choosing data types (fictional demo)",
+    "description": "Choose a type that matches the meaning of the value. Identifiers can be strings even when they contain digits.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2115,
+    "sha256": "9ee6bbae1a493e35f142bbad458b8c15fb64dd6a56964186d3ff486c73c2037b",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "relationships-and-foreign-keys.pdf",
+    "title": "Relationships and foreign keys (fictional demo)",
+    "description": "A foreign key refers to an allowed row in another table, helping keep related records consistent.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2151,
+    "sha256": "01a0bb36bc603b3a39a235a63f343223b1609091b3f9605de7b154c352bcfff8",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "avoiding-repeated-data.pdf",
+    "title": "Avoiding repeated data (fictional demo)",
+    "description": "Keeping one authoritative record for a shared fact reduces inconsistent copies. Related rows refer to it by key.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2120,
+    "sha256": "a9de4dd3bed0412c2b72ba2c24c3bc2a1bff352fb7757a1ca104ed40f396a1d2",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "sorting-results.pdf",
+    "title": "Sorting results (fictional demo)",
+    "description": "Sorting puts results into an explicit order. A second unique sort key makes tied values deterministic.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2094,
+    "sha256": "5aab853a3aed77d6bc408b4bb160bf42ddef5f6aa6c0014caa2f733dba38f783",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "filtering-records.pdf",
+    "title": "Filtering records (fictional demo)",
+    "description": "A filter selects rows that meet a condition. Combining conditions narrows or broadens the selection.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2088,
+    "sha256": "c0a6344ab2638040bd8653e941eef1ad941c125c538d299c11a724248c936dc2",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "grouping-and-totals.pdf",
+    "title": "Grouping and totals (fictional demo)",
+    "description": "An aggregate summarizes rows, such as a count or sum. Grouping produces one summary for each selected category.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2098,
+    "sha256": "13fab4d726f58e9829b4948a34954106cfbdf26e18eabe1b1c50b64302f74a02",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "indexes-and-lookups.pdf",
+    "title": "Indexes and lookups (fictional demo)",
+    "description": "An index can help locate matching rows. Indexes also take space and add work when indexed values change.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2120,
+    "sha256": "b6de70508fd2268b1f6df2a9bbc974420ec0dc831ecbac849668740ef825f409",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "transactions-and-consistency.pdf",
+    "title": "Transactions and consistency (fictional demo)",
+    "description": "A transaction groups changes so they can succeed together or roll back together. Constraints still enforce valid data.",
+    "mimeType": "application/pdf",
+    "sizeBytes": 2155,
+    "sha256": "3816036981eaca0d73006bb9d571d9eca3c0dabbd123bd81a08dae2cc4afb5a6",
+    "offeringId": "30000000-0000-4000-8000-000000000002",
+    "license": "CC0-1.0",
+    "preview": true
+  }
+]

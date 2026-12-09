@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "programming-basics.pdf",
+    "title": "Programming basics (fictional demo)",
+    "mimeType": "application/pdf",
+    "sizeBytes": 1937,
+    "sha256": "ab9f5b2033f4269d7e68fb60e3824e6eb79f1c39be42cf0b93bbb13a2bc4af9d",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": true
+  },
+  {
+    "filename": "programming-practice.docx",
+    "title": "Programming practice (fictional demo)",
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "sizeBytes": 36954,
+    "sha256": "4cbb26498b7f7425d095247c01a0c0a191e084ae2e79635ab7495ce4f9861226",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": false
+  },
+  {
+    "filename": "multiplication-practice.xlsx",
+    "title": "Multiplication practice (fictional demo)",
+    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "sizeBytes": 4216,
+    "sha256": "c3434a5635236a3db4f3aa8675fdf18de689174259a3519d2ba0c13f0973eacd",
+    "offeringId": "30000000-0000-4000-8000-000000000001",
+    "license": "CC0-1.0",
+    "preview": false
+  }
+]

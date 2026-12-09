@@ -1,0 +1,309 @@
+{
+  "source": "Figma gYVYg48AhC8mupv2SJPZ2I, page 6:1089; source node mappings in ui-alignment.md",
+  "assets": [
+    {
+      "file": "arrow.svg",
+      "bytes": 465,
+      "sha256": "541da48bbafa77a2e1f18dbf4a80cc2f34f64614444ae9ae85d6e61f2b2265fc",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "auth-book.svg",
+      "bytes": 614,
+      "sha256": "2ade1e05597879412f1e36b97678055e1b0d9f70d70ed81d948fb90d063de771",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "auth-document.svg",
+      "bytes": 1177,
+      "sha256": "017d0029336a1bd700074c7d0bba0eb21e6000d603a8731391e52902e4ec9682",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "auth-reading.svg",
+      "bytes": 841,
+      "sha256": "a1ba2865606ed7e02e869cb58836fd368ca9bc64f57bf3098d42ff6f798c10ab",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "auth-wave-1.svg",
+      "bytes": 784,
+      "sha256": "93f573539c028884e60af3c2290f4d69769c6769ecb3694578b2bab18fe8808f",
+      "width": 670.95,
+      "height": 157.884
+    },
+    {
+      "file": "auth-wave-2.svg",
+      "bytes": 462,
+      "sha256": "abb2c4d73c3dafd691c6a37bb92e989f442ac9ad30271fc8dd94a81873475644",
+      "width": 670.95,
+      "height": 93.0365
+    },
+    {
+      "file": "back.svg",
+      "bytes": 465,
+      "sha256": "818bb77cd273434d9b89b0f37c00517791ae3d57d071d8cc822bac2519d2c52b",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "banner-wave-1.svg",
+      "bytes": 394,
+      "sha256": "773b40882181bcd1f09cb3d1e9a0abfea3addb2b46fb6c7686707f7cc65fbfc2",
+      "width": 1386.93,
+      "height": 60.5266
+    },
+    {
+      "file": "banner-wave-2.svg",
+      "bytes": 396,
+      "sha256": "9fe530bfa195374c74c4f77b47f9f226da29c93b21aa473aab5c4abacd7c53b7",
+      "width": 1386.87,
+      "height": 57.4874
+    },
+    {
+      "file": "book.svg",
+      "bytes": 841,
+      "sha256": "ed77f32adb173339e7459a58842b7d851a539a723e8ba039c95f6f7ef3c36803",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "document.svg",
+      "bytes": 1180,
+      "sha256": "84332054b42d9082c327ab12f709940539ddb01676a63e3c55f7b77698315bd7",
+      "width": 20,
+      "height": 20
+    },
+    {
+      "file": "download.svg",
+      "bytes": 664,
+      "sha256": "d15937a3c9cc28c4790644abb2fcafd118685e3e41bd0c7898ee9f8ec5679c20",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "email.svg",
+      "bytes": 732,
+      "sha256": "588d823511d95bab601b22b33d6d9d91da9dcb7fe2209af4f11ef81d38df2250",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "eye.svg",
+      "bytes": 806,
+      "sha256": "3f37f4437486a53350f55e0b083ecc5888845e5c2f51ead68a0c5dc52f61b3b4",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "faculty-aviation.svg",
+      "bytes": 700,
+      "sha256": "9d9d37d9310614c78a74905b135fa5023329ec991172b4ba4d016a268b124bea",
+      "width": 32,
+      "height": 32,
+      "node": "18:3406"
+    },
+    {
+      "file": "faculty-engineering.svg",
+      "bytes": 1203,
+      "sha256": "680c8f6defc16f8dd9ba441fcc45d0b3b062d0f84e701062cf5d0c5423afeb44",
+      "width": 32,
+      "height": 32,
+      "node": "18:3370"
+    },
+    {
+      "file": "faculty-hospitality.svg",
+      "bytes": 778,
+      "sha256": "d587e6a62cf6774f3dd545e5b4c443af5633209352764a4e1d98c3299eac1804",
+      "width": 32,
+      "height": 32,
+      "node": "18:3353"
+    },
+    {
+      "file": "faculty-language.svg",
+      "bytes": 831,
+      "sha256": "ac3b4e0f165d7f496e2f84f0a5e234124bd90d8a9716060610b14a6bbd19b516",
+      "width": 32,
+      "height": 32,
+      "node": "18:3389"
+    },
+    {
+      "file": "faculty-management.svg",
+      "bytes": 503,
+      "sha256": "22aef27e3585f77ce732b71b59db09b3646407ef7aac2f05f7888ca714435925",
+      "width": 32,
+      "height": 32,
+      "node": "18:3421"
+    },
+    {
+      "file": "faculty-technology.svg",
+      "bytes": 2445,
+      "sha256": "45a7d7790efa1fa2097caf89984f933d7c628e865e4a2ef735ed85d25ccb19bd",
+      "width": 32,
+      "height": 32,
+      "node": "18:3305"
+    },
+    {
+      "file": "faculty-thai.svg",
+      "bytes": 1053,
+      "sha256": "972cd17f6c1bdb675a7cbfa2c038044e8aae7c0338276bd20da1d45d9f470b56",
+      "width": 32,
+      "height": 32,
+      "node": "18:3333"
+    },
+    {
+      "file": "guest.svg",
+      "bytes": 890,
+      "sha256": "51416db5192e396fa9d140f69a9767fa00daaf4542ccba87f4feb7b78aa3fd23",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "home-wave-1.svg",
+      "bytes": 390,
+      "sha256": "8de00f03675c9550e32cb0e0329e4de34c7de64764cdeeedf0fb53dc9bc38317",
+      "width": 1422.4,
+      "height": 52.5757,
+      "node": "18:3291"
+    },
+    {
+      "file": "home-wave-2.svg",
+      "bytes": 394,
+      "sha256": "ed8e7c6db689971d0a91feb5578a0919be9842edff50ecf9a5648969cf94a1a6",
+      "width": 1422.36,
+      "height": 52.2651,
+      "node": "18:3292"
+    },
+    {
+      "file": "home-wave-3.svg",
+      "bytes": 366,
+      "sha256": "8224adad7c2f85ed09a0645256c561e9a115c641fb0ef6af1f9f8c99e7d96118",
+      "width": 1422.22,
+      "height": 73.3333,
+      "node": "18:3293"
+    },
+    {
+      "file": "kbu-wordmark.svg",
+      "bytes": 1214,
+      "sha256": "67d65063994d64274031b3fe6d138e0734c6f8288ba550800c55e9ce970c43cd",
+      "width": 320,
+      "height": 99.55
+    },
+    {
+      "file": "landing-glow.svg",
+      "bytes": 363,
+      "sha256": "4321049ce2df980f24cc5d717b569fb2d5aeb9a60f8321c8e8731cbad5fc4a80",
+      "width": 1280,
+      "height": 224
+    },
+    {
+      "file": "landing-wave-1.svg",
+      "bytes": 850,
+      "sha256": "4cfd5a5f0b9f021184647948f74195c2b23fbfa0511096edd066ddfa473450b2",
+      "width": 1351.11,
+      "height": 163.434
+    },
+    {
+      "file": "landing-wave-2.svg",
+      "bytes": 786,
+      "sha256": "f7a3284eeeff1fb1c849c169c1dab46fd1ff5c6ffe575d2aec1db2e47b8572a0",
+      "width": 1351.11,
+      "height": 108.165
+    },
+    {
+      "file": "landing-wave-3.svg",
+      "bytes": 395,
+      "sha256": "67c51428c517186ddd59b5436308971a841d2271698422527abb071c17df0ed3",
+      "width": 1352.07,
+      "height": 66.5981
+    },
+    {
+      "file": "lock.svg",
+      "bytes": 747,
+      "sha256": "d3932f9c6cf3c4ce43d2bff1e5c0a1e6b84d0b331da97b7fab7e0e0df4d85b99",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "major-card.svg",
+      "bytes": 2445,
+      "sha256": "45a7d7790efa1fa2097caf89984f933d7c628e865e4a2ef735ed85d25ccb19bd",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "major.svg",
+      "bytes": 2036,
+      "sha256": "f6652b24f191d1597b98e5970e6bddfac25ebb626ce3bb010ad857b751f60ad8",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "file": "member.svg",
+      "bytes": 1018,
+      "sha256": "ee34de31ad1896ab97f582334f0e1762b9788e60ea76532aedca99cc5217af1a",
+      "width": 14,
+      "height": 14
+    },
+    {
+      "file": "profile-wave-1.svg",
+      "bytes": 395,
+      "sha256": "6ab0db1a4baae37c27af4770f0a6f0181ebfaee2bd03f0d8b0b9a6e9eeb85417",
+      "width": 1386.92,
+      "height": 57.7542
+    },
+    {
+      "file": "profile-wave-2.svg",
+      "bytes": 396,
+      "sha256": "8e95a04896a10288f6ab3915b631d03097e0e9f27c19542d640209b1f578c388",
+      "width": 1386.86,
+      "height": 54.8457
+    },
+    {
+      "file": "semester.svg",
+      "bytes": 1372,
+      "sha256": "58a69d05b207db113e6fab8f90c9c395fc8ae3a579375bbd15a8e95e3b494e2b",
+      "width": 14,
+      "height": 14
+    },
+    {
+      "file": "sign-in.svg",
+      "bytes": 1007,
+      "sha256": "838dcb0d09d3ed2201c8d57299144cb5894a628df22049b129d40e8a5adc4722",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "student-id.svg",
+      "bytes": 1233,
+      "sha256": "fb65190a830c9fe3b4f300b2d284b134a19e0bf631053c6748ffa8384c456364",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "user.svg",
+      "bytes": 696,
+      "sha256": "6382ca7666a5bdc0762f53e66792f7696e4aa36e2738946e017525774beea3b2",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "view.svg",
+      "bytes": 806,
+      "sha256": "8c2376a42f47b9cf001c00911c61e2b6ebedbca720d459c2007e34b2b4d7f75f",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "year.svg",
+      "bytes": 917,
+      "sha256": "593c0a0e43b442220ea7866659259f3fbddd976d6356a337850cb97f116b5352",
+      "width": 14,
+      "height": 14
+    }
+  ]
+}

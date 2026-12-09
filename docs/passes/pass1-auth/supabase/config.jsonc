@@ -1,0 +1,8 @@
+{
+  "project_id": "noteshare-kbu",
+  "auth": {
+    "email": {
+      "enable_confirmations": false
+    }
+  }
+}

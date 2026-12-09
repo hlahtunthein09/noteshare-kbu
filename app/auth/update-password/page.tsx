@@ -1,11 +1,2 @@
-import { UpdatePasswordForm } from "@/components/update-password-form";
-
-export default function Page() {
-  return (
-    <div className="flex min-h-svh w-full items-center justify-center p-6 md:p-10">
-      <div className="w-full max-w-sm">
-        <UpdatePasswordForm />
-      </div>
-    </div>
-  );
-}
+import Link from "next/link";
+export default function PasswordRecovery() { return <section className="auth-panel"><h1>Password recovery unavailable</h1><p>Contact the demo operator for access. Email recovery is deferred for this controlled demo.</p><Link href="/auth/login">Back to sign in</Link></section>; }
